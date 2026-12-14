@@ -940,7 +940,6 @@
         :renderable {:render-fn render-rive-scenes
                      :tags #{:rive}
                      :batch-key material-shader
-                     :select-batch-key _node-id
                      :user-data {:rive-scene-pb rive-scene-pb
                                  :rive-file-handle rive-file-handle
                                  :aabb aabb
