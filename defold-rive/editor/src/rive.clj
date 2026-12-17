@@ -1313,6 +1313,7 @@
   (concat
     (resource-node/register-ddf-resource-type workspace
       :ext rive-scene-ext
+      :potential-dependencies {:dependency #{rive-file-ext :atlas}}
       :label "Rive Scene"
       :node-type RiveSceneNode
       :ddf-type rive-scene-pb-class
@@ -1327,6 +1328,7 @@
       :template "/defold-rive/assets/template.rivescene")
     (resource-node/register-ddf-resource-type workspace
       :ext rive-model-ext
+      :potential-dependencies {:dependency #{rive-scene-ext "material"}}
       :label "Rive Model"
       :node-type RiveModelNode
       :ddf-type rive-model-pb-class
